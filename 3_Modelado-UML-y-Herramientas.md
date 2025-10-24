@@ -11,4 +11,3 @@ responsabilidades, y reusabilidad.
 
 ## Diagrama de Casos de Uso
 ![UML](https://github.com/user-attachments/assets/ebc81f71-53eb-4412-95ad-2401e4ba72f8)
-l)
