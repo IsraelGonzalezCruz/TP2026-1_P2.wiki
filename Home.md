@@ -4,3 +4,7 @@ rutinas y entrenadores._
 
 **Contenido de la documentación**
 1. [Análisis del Problema](https://github.com/IsraelGonzalezCruz/TP2026-1_P2/wiki/1_An%C3%A1lisis-del-Problema)
+2. [Requerimientos](https://github.com/IsraelGonzalezCruz/TP2026-1_P2/wiki/2_Requerimientos)
+3. [Modelado y Herramientas](https://github.com/IsraelGonzalezCruz/TP2026-1_P2/wiki/3_Modelado-UML-y-Herramientas)
+4. [Subsistemas](https://github.com/IsraelGonzalezCruz/TP2026-1_P2/wiki/4_Dise%C3%B1o_Subistemas)
+
