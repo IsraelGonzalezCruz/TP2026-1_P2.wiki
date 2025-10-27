@@ -7,9 +7,9 @@ El sistema se edivieide en 4 Modelos y 3 Subsistemas:
  > * Modelos Rutina
 
 ## Gestores
- > * Subsitema 1: Gestión de Usuarios
- > * Subsitema 2: Gestión de Entrenadores
- > * Subsitema 3: Gestión de Rutinas
+ > * Subsistema 1: Gestión de Usuarios
+ > * Subsistema 2: Gestión de Entrenadores
+ > * Subsistema 3: Gestión de Rutinas
 
 ## Servicio
  > * Servicio: Asignación de Rutinas
